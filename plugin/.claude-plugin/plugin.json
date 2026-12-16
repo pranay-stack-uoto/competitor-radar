@@ -1,0 +1,10 @@
+{
+  "name": "competitor-radar",
+  "version": "1.2.0",
+  "description": "Ask Claude about your Competitor Radar scores, competitors, keywords and fixes, and start a fresh crawl.",
+  "author": { "name": "Competitor Radar" },
+  "homepage": "https://competitor-radar-nu-two.vercel.app/connect",
+  "repository": "https://github.com/pranay-stack-uoto/competitor-radar",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["seo", "competitors", "local-seo", "ai-visibility", "site-audit"]
+}

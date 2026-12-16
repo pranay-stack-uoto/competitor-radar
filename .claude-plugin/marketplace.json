@@ -1,0 +1,14 @@
+{
+  "name": "competitor-radar",
+  "owner": { "name": "Competitor Radar" },
+  "metadata": { "description": "Claude plugins for Competitor Radar." },
+  "plugins": [
+    {
+      "name": "competitor-radar",
+      "source": "./plugin",
+      "description": "Ask Claude about your Competitor Radar scores, competitors, keywords and fixes.",
+      "version": "1.2.0",
+      "category": "marketing"
+    }
+  ]
+}

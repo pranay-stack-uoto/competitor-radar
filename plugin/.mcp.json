@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "competitor-radar": {
+      "type": "http",
+      "url": "https://competitor-radar-nu-two.vercel.app/api/mcp",
+      "headers": { "Authorization": "Bearer ${COMPETITOR_RADAR_API_KEY}" }
+    }
+  }
+}
